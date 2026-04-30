@@ -1,4 +1,28 @@
+# Ambiente virtual
 venv/
-__pycache__/
-*.db
 .env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco local
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
